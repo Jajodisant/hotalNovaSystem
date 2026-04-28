@@ -27,8 +27,14 @@ public class Reservation {
     public Integer getReservationID() {return reservationId;}
     public void setReservationID(Integer reservationID) {this.reservationId = reservationID;}
 
+    public Integer getReservationId() {return reservationId;}
+    public void setReservationId(Integer reservationId) {this.reservationId = reservationId;}
+
     public Guest getUser() {return guest;}
     public void setUser(Guest guest) {this.guest = guest;}
+
+    public Guest getGuest() {return guest;}
+    public void setGuest(Guest guest) {this.guest = guest;}
 
     public Room getRoom() {return room;}
     public void setRoom(Room room) {this.room = room;}
@@ -44,4 +50,7 @@ public class Reservation {
 
     public LocalDateTime getCreatAt() {return creatAT;}
     public void setCreatAt(LocalDateTime creatAt) {this.creatAT = creatAt;}
+
+    public LocalDateTime getCreatedAt() {return creatAT;}
+    public void setCreatedAt(LocalDateTime createdAt) {this.creatAT = createdAt;}
 }

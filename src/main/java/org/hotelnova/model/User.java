@@ -22,4 +22,7 @@ public class User extends Person{
 
     public String getAccounType() {return accounType;}
     public void setAccounType(String accounType) {this.accounType = accounType;}
+
+    public String getAccountType() {return accounType;}
+    public void setAccountType(String accountType) {this.accounType = accountType;}
 }
